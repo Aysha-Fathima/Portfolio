@@ -21,6 +21,11 @@ describe('App', () => {
     const compiled = fixture.nativeElement as HTMLElement;
     expect(compiled.querySelector('h1')?.textContent).toContain('Hi, I’m Aysha.');
     expect(compiled.querySelector('.button-outline')?.getAttribute('href')).toBe('/Aysha-Fathima-Resume.pdf');
+    const sayHello = compiled.querySelector('.contact-actions .button-primary');
+    expect(sayHello?.getAttribute('href')).toBe(
+      'https://mail.google.com/mail/?view=cm&fs=1&to=fathimaayesha994@gmail.com',
+    );
+    expect(sayHello?.getAttribute('target')).toBe('_blank');
   });
 
   it('should filter projects by category', async () => {

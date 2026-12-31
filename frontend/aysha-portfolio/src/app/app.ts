@@ -23,7 +23,7 @@ export class App {
   protected readonly email = 'fathimaayesha994@gmail.com';
   protected readonly resumeUrl = '/Aysha-Fathima-Resume.pdf';
   protected readonly githubUrl = 'https://github.com/Aysha-Fathima';
-  protected readonly linkedInUrl = 'https://www.linkedin.com/in/aysha-fathima';
+  protected readonly linkedInUrl = 'https://www.linkedin.com/in/aysha-fathima-052037244/';
   protected readonly currentYear = new Date().getFullYear();
 
   protected readonly filters: { label: string; value: ProjectFilter }[] = [

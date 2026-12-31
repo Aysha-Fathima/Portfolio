@@ -207,7 +207,7 @@
         <p>Interested in full-stack engineering, AI integrations, and building products that solve real problems. I’m always happy to connect.</p>
       </div>
       <div class="contact-actions">
-        <a class="button button-primary" [href]="'mailto:' + email">Say hello <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary" [href]="'https://mail.google.com/mail/?view=cm&fs=1&to=' + email" target="_blank" rel="noopener noreferrer">Say hello <span aria-hidden="true">↗</span></a>
         <button class="copy-email" type="button" (click)="copyEmail()">
           {{ emailCopied() ? 'Email copied!' : email }}
           <span aria-hidden="true">{{ emailCopied() ? '✓' : '⧉' }}</span>
