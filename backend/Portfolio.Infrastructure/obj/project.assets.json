@@ -1,0 +1,117 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "Portfolio.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "Portfolio.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/Portfolio.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Portfolio.Application.dll": {}
+        }
+      },
+      "Portfolio.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/Portfolio.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/Portfolio.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Portfolio.Application/1.0.0": {
+      "type": "project",
+      "path": "../Portfolio.Application/Portfolio.Application.csproj",
+      "msbuildProject": "../Portfolio.Application/Portfolio.Application.csproj"
+    },
+    "Portfolio.Domain/1.0.0": {
+      "type": "project",
+      "path": "../Portfolio.Domain/Portfolio.Domain.csproj",
+      "msbuildProject": "../Portfolio.Domain/Portfolio.Domain.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "Portfolio.Application >= 1.0.0",
+      "Portfolio.Domain >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\hp\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\hp\\OneDrive\\Desktop\\MyWebsite\\AyshaPortfolio\\backend\\Portfolio.Infrastructure\\Portfolio.Infrastructure.csproj",
+      "projectName": "Portfolio.Infrastructure",
+      "projectPath": "C:\\Users\\hp\\OneDrive\\Desktop\\MyWebsite\\AyshaPortfolio\\backend\\Portfolio.Infrastructure\\Portfolio.Infrastructure.csproj",
+      "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\hp\\OneDrive\\Desktop\\MyWebsite\\AyshaPortfolio\\backend\\Portfolio.Infrastructure\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "C:\\Users\\hp\\OneDrive\\Desktop\\MyWebsite\\AyshaPortfolio\\backend\\Portfolio.Application\\Portfolio.Application.csproj": {
+              "projectPath": "C:\\Users\\hp\\OneDrive\\Desktop\\MyWebsite\\AyshaPortfolio\\backend\\Portfolio.Application\\Portfolio.Application.csproj"
+            },
+            "C:\\Users\\hp\\OneDrive\\Desktop\\MyWebsite\\AyshaPortfolio\\backend\\Portfolio.Domain\\Portfolio.Domain.csproj": {
+              "projectPath": "C:\\Users\\hp\\OneDrive\\Desktop\\MyWebsite\\AyshaPortfolio\\backend\\Portfolio.Domain\\Portfolio.Domain.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.316/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

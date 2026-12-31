@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 540" role="img" aria-labelledby="portrait-title portrait-description">
+  <title id="portrait-title">Cartoon portrait of Aysha</title>
+  <desc id="portrait-description">A friendly illustrated portrait of a smiling woman with shoulder-length dark hair, glasses, and a patterned coral top.</desc>
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f1ff"/>
+      <stop offset="1" stop-color="#d8f0eb"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#f4c5a6"/>
+      <stop offset="1" stop-color="#d99b7e"/>
+    </linearGradient>
+    <linearGradient id="hair" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#272329"/>
+      <stop offset="1" stop-color="#141820"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e78870"/>
+      <stop offset="1" stop-color="#c85d59"/>
+    </linearGradient>
+    <filter id="shadow" x="-.2" y="-.2" width="1.4" height="1.5">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dy="8"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".13"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="shirt-clip"><path d="M96 540c8-93 43-147 105-162l29 28 31-28c63 15 98 69 106 162Z"/></clipPath>
+  </defs>
+
+  <rect width="460" height="540" rx="30" fill="url(#backdrop)"/>
+  <circle cx="364" cy="104" r="58" fill="#fff" opacity=".48"/>
+  <circle cx="72" cy="250" r="37" fill="#fff" opacity=".38"/>
+  <path d="M30 430c49-45 86-49 122-25M319 85c34-31 66-34 104-12" fill="none" stroke="#74b8ad" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+  <g filter="url(#shadow)">
+    <!-- Hair behind the shoulders -->
+    <path d="M130 217c-11-72 9-141 58-166 30-16 82-18 116 3 53 34 58 100 39 172l-7 103c-2 33-26 65-51 57l-160-11c-29-2-43-27-41-61Z" fill="url(#hair)"/>
+    <path d="M140 212c-15 49-15 114 1 155 8 19 17 28 29 25l4-149ZM329 198c18 55 15 121-1 159-8 18-17 25-28 23l-3-144Z" fill="#20232c"/>
+
+    <!-- Neck and shoulders -->
+    <path d="M181 324h99v80c-20 24-77 23-99 0Z" fill="url(#skin)"/>
+    <path d="M96 540c8-93 43-147 105-162l29 28 31-28c63 15 98 69 106 162Z" fill="url(#shirt)"/>
+    <g clip-path="url(#shirt-clip)" opacity=".82">
+      <path d="m99 407 45-32 37 36-42 47ZM271 382l51 24-23 48-47-27ZM173 458l43-41 37 31-41 52ZM301 466l55-23 24 45-55 34ZM100 506l44-38 33 33-35 43Z" fill="#efb36f"/>
+      <path d="m198 375 27 28-28 30-28-24ZM253 454l32-31 31 27-28 36ZM132 437l27-25 25 24-26 29Z" fill="#29323d"/>
+      <circle cx="298" cy="507" r="19" fill="#29323d"/>
+      <circle cx="205" cy="505" r="15" fill="#e9a37e"/>
+    </g>
+    <path d="m181 378 49 33 50-34" fill="none" stroke="#bd665e" stroke-width="4" stroke-linecap="round"/>
+
+    <!-- Face -->
+    <path d="M145 183c0-74 36-119 88-119s88 45 88 119v54c0 66-39 111-88 111s-88-45-88-111Z" fill="url(#skin)"/>
+    <path d="M141 187c-1-76 34-137 92-137 50 0 91 43 94 114-21-5-41-17-59-36-21 28-67 43-127 42Z" fill="url(#hair)"/>
+    <path d="M143 155c28-30 38-60 37-89M166 120c34-15 58-37 69-68M302 143c-4-29-15-54-35-73" fill="none" stroke="#39323a" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Ears -->
+    <path d="M146 207c-17-13-28 2-23 25 4 18 15 26 27 21ZM321 207c17-13 28 2 23 25-4 18-15 26-27 21Z" fill="#dfaa8d"/>
+
+    <!-- Glasses -->
+    <g fill="#f7fbff" fill-opacity=".12" stroke="#20262d" stroke-width="7">
+      <rect x="151" y="191" width="73" height="49" rx="15"/>
+      <rect x="242" y="191" width="73" height="49" rx="15"/>
+      <path d="M224 207c6-6 12-6 18 0" fill="none" stroke-linecap="round"/>
+    </g>
+    <path d="M159 199h16M250 199h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+
+    <!-- Eyes and expression -->
+    <path d="M169 215c7-7 17-7 24 0M260 215c7-7 17-7 24 0" fill="none" stroke="#45312d" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="181" cy="218" r="4" fill="#252b31"/><circle cx="272" cy="218" r="4" fill="#252b31"/>
+    <path d="M227 220c-3 17-10 34-8 39 3 5 9 6 14 3" fill="none" stroke="#bd8068" stroke-width="3" stroke-linecap="round"/>
+    <path d="M196 278c18 21 53 22 72 0-3 28-17 43-36 43s-33-15-36-43Z" fill="#a9444b"/>
+    <path d="M202 280c16 8 43 8 61 0-7 13-16 18-31 18s-23-5-30-18Z" fill="#fff5eb"/>
+    <path d="M168 261c8 6 15 7 22 6M280 267c8 1 15-1 22-6" fill="none" stroke="#cd8b76" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <circle cx="165" cy="262" r="12" fill="#df8d83" opacity=".24"/><circle cx="304" cy="262" r="12" fill="#df8d83" opacity=".24"/>
+  </g>
+</svg>
